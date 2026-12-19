@@ -5,7 +5,7 @@ const app = express();
 require('dotenv').config();
 
 //connect to database
-connectDB();
+ await connectDB();
 const { createUser, loginUser } = require('../controller/userservices');        
 
 //middleware
